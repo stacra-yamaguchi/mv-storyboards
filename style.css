@@ -125,3 +125,5 @@ dialog p { padding: .45rem .25rem 0; }
   .detail-intro { gap: 1.45rem; }
   .footer { align-items: flex-start; flex-wrap: wrap; }
 }
+
+.short-link { display: block; width: fit-content; margin-top: .7rem; color: var(--muted); font-size: .86rem; }
